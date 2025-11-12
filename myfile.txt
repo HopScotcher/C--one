@@ -1,0 +1,27 @@
+Project 1: Advanced Console Calculator
+
+This project starts simple but adds complexity by introducing error handling, method structure, and loops.
+
+    Core Idea: Create a calculator that repeatedly asks the user for two numbers and an operation, then displays the result.
+
+    Topics Used:
+
+        User Input: Console.ReadLine() to get numbers and the operator.
+
+        Data Types & Type Casting: Read input as string, cast to double using double.TryParse().
+
+        Operators: +, -, *, /.
+
+        Switch Statement: To select which operation to perform based on the user's operator (+, -, etc.).
+
+        Methods: Put each operation in its own method (e.g., static double Add(double a, double b)).
+
+        While Loop: A main while (true) loop to keep the calculator running until the user types "exit".
+
+        Exceptions:
+
+            Use double.TryParse() to handle invalid number inputs (an alternative to try-catch).
+
+            Inside your Divide method, check if the second number is zero. If it is, throw new DivideByZeroException("You cannot divide by zero.").
+
+        Break/Continue: Use break to exit the while loop if the user types "exit".
